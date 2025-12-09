@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Activity Logs — mngti apple ke</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#0B5FFF;--muted:#6B7280}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter;background:#fff;color:#111827;display:flex}
+.sidebar{width:250px;background:#f8f9fc;padding:24px;border-right:1px solid #e5e7eb}
+.main{flex:1;padding:28px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:18px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:12px;border-bottom:1px solid #f3f4f6}
+.filter{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+</style>
+</head>
+<body>
+<aside class="sidebar"><div style="font-family:Poppins;font-weight:600">mngti <span style="color:var(--primary)">apple</span> ke</div></aside>
+<main class="main">
+  <h2 style="font-family:Poppins">Activity Logs</h2>
+  <div class="card">
+    <div class="filter">
+      <input type="date" /><input type="text" placeholder="Search logs" style="padding:8px;border:1px solid #d1d5db;border-radius:8px" />
+      <a class="btn" href="#" style="background:#111827;color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none">Filter</a>
+    </div>
+    <table class="table">
+      <thead><tr><th>Time</th><th>User</th><th>Action</th><th>IP</th></tr></thead>
+      <tbody>
+        <tr><td>2025-01-12 14:03</td><td>admin</td><td>Updated product iPhone 12</td><td>41.89.23.12</td></tr>
+        <tr><td>2025-01-11 09:21</td><td>mercy</td><td>Processed order #2037</td><td>41.89.23.45</td></tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+</body>
+</html>
